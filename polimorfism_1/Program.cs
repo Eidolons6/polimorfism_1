@@ -13,7 +13,7 @@ class ImageProsessor
     {
         if (persen <= 0)
         {
-            Console.WriteLine("Error! Persentase tidak boleh nol atau negatif");
+            Console.WriteLine("Error!! Persentase tidak boleh nol atau negatif");
         }
         else if (persen < 100)
         {
